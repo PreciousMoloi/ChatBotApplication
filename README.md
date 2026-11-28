@@ -1,4 +1,4 @@
-##Cybersecurity Awareness Chatbot
+Cybersecurity Awareness Chatbot
 
 A C# Windows desktop application designed to promote cybersecurity awareness through interactive chatbot conversations, educational quizzes, task management and activity tracking.
 
